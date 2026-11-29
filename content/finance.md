@@ -11,6 +11,7 @@ weight: 1
   {{< section-tag link="https://www.thebell.co.kr/" title="더 벨" >}}
   {{< section-tag link="https://www.numbers.co.kr/" title="넘버스" >}}
   {{< section-tag link="https://dealsite.co.kr/" title="딜사이트" >}}
+  {{< section-tag link="https://www.s-econ.kr/" title="주주경제신문" >}}
   {{< section-tag link="https://www.wsj.com/" title="WSJ" >}}
   {{< section-tag link="https://bloomberg.com/" title="Bloomberg" >}}
   {{< section-tag link="https://app.ft.com/stream/home" title="FT" >}}
