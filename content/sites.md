@@ -57,7 +57,6 @@ weight: 6
 
 ### Treasury Companies
 <div class="section-tags">
-  {{< section-tag link="https://www.anchorage.com/" title="Anchorage Digital" >}}
   {{< section-tag link="https://strive.com/" title="Strive" >}}
   {{< section-tag link="https://www.strategy.com/" title="Strategy" >}}
   {{< section-tag link="https://metaplanet.jp/en" title="Metaplanet" >}}
@@ -81,7 +80,7 @@ weight: 6
 
 ### Custodian
 <div class="section-tags">
-  {{< section-tag link="https://www.ankr.com/" title="Ankr" >}}
+  {{< section-tag link="https://www.anchorage.com/" title="Anchorage Digital" >}}
   {{< section-tag link="https://www.fireblocks.com/" title="Fireblocks" >}}
   {{< section-tag link="https://www.bitgo.com/" title="Bitgo" >}}
 </div>
@@ -100,6 +99,7 @@ weight: 6
   {{< section-tag link="https://centrifuge.io/" title="Centrifuge" >}}
   {{< section-tag link="https://www.maple.finance/" title="Maple Finance" >}}
   {{< section-tag link="https://www.backed.fi/" title="Backed Finance" >}}
+  {{< section-tag link="https://www.paxos.com/" title="Paxos" >}}
 </div>
 
 ### RPC Nodes
