@@ -3,6 +3,7 @@ title: Sites
 weight: 6
 ---
 
+### Traditional Finance
 <div class="section-tags">
   {{< section-tag link="https://www.cmegroup.com/" title="CME Group" >}}
   {{< section-tag link="https://www.cboe.com/" title="CBOE" >}}
@@ -21,14 +22,12 @@ weight: 6
   {{< section-tag link="https://job.alio.go.kr/recruit.do" title="잡알리오" >}}
 </div>
 
----
 
+### L1
 <div class="section-tags">
   {{< section-tag link="https://bitcoin.org/ko/" title="Bitcoin.org" >}}
   {{< section-tag link="https://developer.bitcoin.org/index.html" title="Bitcoin Developer" >}}
-  {{< section-tag link="https://ercs.ethereum.org/" title="Ethereum Improvement Proposals" >}}
   {{< section-tag link="https://ethereum.org/ko/" title="Ethereum" >}}
-  {{< section-tag link="https://www.soliditylang.org/" title="Solidity" >}}
   {{< section-tag link="https://tron.network/" title="Tron" >}}
   {{< section-tag link="https://solana.com/ko" title="Solana" >}}
   {{< section-tag link="https://ripple.com/" title="Ripple" >}}
@@ -43,6 +42,10 @@ weight: 6
   {{< section-tag link="https://z.cash/" title="ZCash" >}}
   {{< section-tag link="https://www.getmonero.org/" title="Monero" >}}
   {{< section-tag link="https://www.near.org/" title="NEAR" >}}
+ </div>
+
+ ### L2
+<div class="section-tags">
   {{< section-tag link="https://arbitrum.io/" title="Arbitrum" >}}
   {{< section-tag link="https://optimism.io/" title="Optimism" >}}
   {{< section-tag link="https://base.org/" title="Base" >}}
@@ -51,37 +54,57 @@ weight: 6
   {{< section-tag link="https://www.mantle.xyz/" title="Mantle" >}}
 </div>
 
----
 
+### Treasury Companies
 <div class="section-tags">
-  {{< section-tag link="https://www.binance.com/en/markets" title="Binance" >}}
-  {{< section-tag link="https://www.okx.com/markets" title="OKX" >}}
-  {{< section-tag link="https://www.kraken.com/" title="Kraken" >}}
-  {{< section-tag link="https://www.coinbase.com/" title="Coinbase" >}}
   {{< section-tag link="https://www.anchorage.com/" title="Anchorage Digital" >}}
   {{< section-tag link="https://strive.com/" title="Strive" >}}
   {{< section-tag link="https://www.strategy.com/" title="Strategy" >}}
   {{< section-tag link="https://metaplanet.jp/en" title="Metaplanet" >}}
   {{< section-tag link="https://www.bitminetech.io/" title="Bitmine" >}}
+</div>
+
+### Stablecoin
+<div class="section-tags">
   {{< section-tag link="https://circle.com/" title="Circle" >}}
   {{< section-tag link="https://tether.to/" title="Tether" >}}
+</div>
+
+### Custodian
+<div class="section-tags">
   {{< section-tag link="https://www.ankr.com/" title="Ankr" >}}
   {{< section-tag link="https://www.fireblocks.com/" title="Fireblocks" >}}
   {{< section-tag link="https://www.bitgo.com/" title="Bitgo" >}}
+</div>
+
+### Oracle
+<div class="section-tags">
   {{< section-tag link="https://chain.link/" title="Chainlink" >}}
   {{< section-tag link="https://consensys.com/" title="Consensys" >}}
+</div>
+
+### RWA
+<div class="section-tags">
   {{< section-tag link="https://securitize.io/" title="Securitize" >}}
   {{< section-tag link="https://superstate.com/" title="Superstate" >}}
   {{< section-tag link="https://ondo.finance/" title="Ondo" >}}
   {{< section-tag link="https://centrifuge.io/" title="Centrifuge" >}}
   {{< section-tag link="https://www.maple.finance/" title="Maple Finance" >}}
   {{< section-tag link="https://www.backed.fi/" title="Backed Finance" >}}
+</div>
+
+### RPC Nodes
+<div class="section-tags">
   {{< section-tag link="https://www.alchemy.com/" title="Alchemy" >}}
   {{< section-tag link="https://www.infura.io/" title="Infura" >}}
 </div>
 
----
+### Cross-chain
+<div class="section-tags">
+  {{< section-tag link="https://www.layerzero.org/" title="LayerZero" >}}
+</div>
 
+### DeFi
 <div class="section-tags">
   {{< section-tag link="https://app.derive.xyz/" title="Derive" >}}
   {{< section-tag link="https://app.hyperliquid.xyz/" title="Hyperliquid" >}}
@@ -101,5 +124,4 @@ weight: 6
   {{< section-tag link="https://1inch.com/" title="1inch" >}}
   {{< section-tag link="https://www.dydx.xyz/" title="dYdX" >}}
   {{< section-tag link="https://perp.com/" title="Perpetual Protocol" >}}
-  {{< section-tag link="https://www.layerzero.org/" title="LayerZero" >}}
 </div>
