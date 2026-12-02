@@ -64,6 +64,15 @@ weight: 6
   {{< section-tag link="https://www.bitminetech.io/" title="Bitmine" >}}
 </div>
 
+### Mining Companies
+<div class="section-tags">
+  {{< section-tag link="https://www.hut8.com/" title="Hut8" >}}
+  {{< section-tag link="https://www.riotplatforms.com/" title="Riot" >}}
+  {{< section-tag link="https://www.bitdeer.com/" title="Bitdeer" >}}
+  {{< section-tag link="https://www.corescientific.com/" title="Core Scientific" >}}
+</div>
+
+
 ### Stablecoin
 <div class="section-tags">
   {{< section-tag link="https://circle.com/" title="Circle" >}}
