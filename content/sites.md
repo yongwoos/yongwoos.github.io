@@ -88,7 +88,6 @@ weight: 6
 ### Oracle
 <div class="section-tags">
   {{< section-tag link="https://chain.link/" title="Chainlink" >}}
-  {{< section-tag link="https://consensys.com/" title="Consensys" >}}
 </div>
 
 ### RWA
