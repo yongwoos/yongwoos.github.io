@@ -44,6 +44,7 @@ weight: 1
   {{< section-tag link="http://www.economy21.co.kr/news/articleList.html?sc_area=I&sc_word=ecoego" title="이코노미21-양영빈" >}}
   {{< section-tag link="https://www.breakingviews.com/" title="Breakingviews" >}}
   {{< section-tag link="https://www.bloomberg.com/businessweek" title="Bloomberg Businessweek" >}}
+  {{< section-tag link="https://www.pimco.com/kr/en/insights#sort=%40publishz32xdate%20descending" title="Pimco Insight" >}}
   {{< section-tag link="https://libertystreeteconomics.newyorkfed.org/" title="Liberty Street Economics" >}}
   {{< section-tag link="https://ria.disciplinefunds.com/category/discipline-alerts/" title="Discipline Alerts" >}}
   {{< section-tag link="https://www.pragcap.com/blog/" title="Pragmatic Capital" >}}
