@@ -3,7 +3,7 @@ title: Sites
 weight: 6
 ---
 
-### Traditional Finance
+### Finance
 <div class="section-tags">
   {{< section-tag link="https://www.cmegroup.com/" title="CME Group" >}}
   {{< section-tag link="https://www.cboe.com/" title="CBOE" >}}
@@ -13,6 +13,7 @@ weight: 6
   {{< section-tag link="https://www.dtcc.com/" title="DTCC" >}}
   {{< section-tag link="https://www.sec.gov/" title="SEC" >}}
   {{< section-tag link="https://www.cftc.gov/" title="CFTC" >}}
+  {{< section-tag link="https://www.federalreserve.gov/" title="FED" >}}
   {{< section-tag link="https://www.bok.or.kr/portal/main/main.do" title="한국은행" >}}
   {{< section-tag link="https://www.fsc.go.kr/index" title="금융위원회" >}}
   {{< section-tag link="https://www.ksd.or.kr/ko/" title="예탁결제원" >}}
