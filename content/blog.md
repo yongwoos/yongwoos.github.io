@@ -82,4 +82,5 @@ weight: 3
   {{< section-tag link="https://www.donga.com/news/Series/70010600000002" title="이주현의 경매길라잡이" >}}
   {{< section-tag link="https://brunch.co.kr/magazine/gusi" title="알기쉽게 풀어쓴 거시경제학" >}}
   {{< section-tag link="https://jin1413.tistory.com/" title="최과장의 채권이야기" >}}
+  {{< section-tag link="https://blog.naver.com/PostList.naver?blogId=14t_cs&categoryName=교과서%20속%20세상%20보기&categoryNo=25&logCode=0" title="최과장의 채권이야기" >}}
 </div>
