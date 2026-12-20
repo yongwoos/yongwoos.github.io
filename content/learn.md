@@ -4,6 +4,7 @@ weight: 5
 ---
 
 <div class="section-tags">
+  {{< section-tag link="https://www.kcie.or.kr/" title="전국투자자교육협의회" >}}
   {{< section-tag link="https://www.opinionnews.co.kr/news/articleList.html?sc_serial_code=SRN4" title="증시 흑역사 시리즈" >}}
   {{< section-tag link="https://namu.wiki/w/틀:한국의%20경제%20사건%20사고" title="한국의 경제 사건 사고" >}}
   {{< section-tag link="https://story.pay.naver.com/popular" title="네이버페이 머니스토리" >}}
@@ -15,7 +16,6 @@ weight: 5
   {{< section-tag link="https://www.bok.or.kr/portal/singl/multiCont/list.do?pageIndex=&targetDepth=&menuNo=201151&searchOptn8=&type=&syncMenuChekKey=1&searchCnd=1&searchKwd=&date=&sdate=&edate=&sort=1&pageUnit=12" title="한국은행-멀티콘텐츠" >}}
   {{< section-tag link="https://eiec.kdi.re.kr/" title="KDI 경제교육·정보센터" >}}
   {{< section-tag link="https://kwfixedincome.co.kr/" title="kwFI" >}}
-  {{< section-tag link="https://www.kcie.or.kr/" title="전국투자자교육협의회" >}}
   {{< section-tag link="https://decrypt.co/explainers" title="Decrypt-Learn" >}}
   {{< section-tag link="https://www.theblock.co/learn" title="The Block-Learn" >}}
   {{< section-tag link="https://upbitcare.com/academy/education/coin" title="업비트 교육" >}}
