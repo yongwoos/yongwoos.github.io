@@ -1,4 +1,4 @@
 ---
 title: Kubernetes
 ---
-{{< section-tags >}}
+{{< views >}}

@@ -1,4 +1,4 @@
 ---
 title: AWS
 ---
-{{< section-tags >}}
+{{< views >}}

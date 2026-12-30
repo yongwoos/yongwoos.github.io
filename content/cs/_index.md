@@ -1,4 +1,4 @@
 ---
 title: CS
 ---
-{{< section-tags >}}
+{{< views >}}

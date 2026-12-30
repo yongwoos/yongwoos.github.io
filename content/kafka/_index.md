@@ -1,4 +1,4 @@
 ---
 title: Kafka
 ---
-{{< section-tags >}}
+{{< views >}}
