@@ -2,8 +2,7 @@
 title: Hashtags
 weight: 7
 ---
-
-<div class="section-tags">
+{{< tags >}}
 디지털자산기본법
 토큰증권법
 자본시장법
@@ -24,8 +23,7 @@ AI금융경제추진단
 한국벤처투자
 한국성장금융
 지방이전
-</div>
-
+{{< /tags >}}
 ---
 
 <div class="section-tags">
