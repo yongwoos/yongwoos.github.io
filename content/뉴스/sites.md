@@ -1,6 +1,5 @@
 ---
 title: Sites
-weight: 6
 ---
 
 ### Finance

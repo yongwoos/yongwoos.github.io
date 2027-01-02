@@ -1,6 +1,5 @@
 ---
 title: Hashtags
-weight: 7
 ---
 {{< tags >}}
 디지털자산기본법
